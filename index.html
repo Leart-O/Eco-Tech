@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eco-Tech – Code for a Greener Future</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Each drawing is made once here. Every <use href="#name"> shows a copy of it. -->
+  <svg hidden>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M9.5 2h5v11l5-4.5v6.5L12 22l-7.5-7V8.5l5 4.5z" fill="currentColor"/></symbol>
+
+    <!-- Vehicles from the side. "currentColor" takes the colour that we give to each one below. -->
+    <symbol id="car" viewBox="0 0 120 44">
+      <path d="M4 34c-2-7-1-12 8-13l18-3C38 8 44 4 56 4h14c10 0 17 5 24 14l14 3c8 2 9 7 8 13z" fill="currentColor"/>
+      <path d="M37 18c5-7 10-9 17-9h5v9zM64 9h6c8 0 13 4 18 9H64z" fill="#24343a"/>
+      <path d="M109 23l6 4v3h-6z" fill="#fff3b0"/>
+      <path d="M4 24h5v5H3z" fill="#b01e17"/>
+      <path d="M62 20v12M68 22h6" stroke="#16191a" stroke-opacity=".35" stroke-width="1.5"/>
+      <g fill="#1b2022"><circle cx="28" cy="35" r="8.5"/><circle cx="93" cy="35" r="8.5"/></g>
+      <g fill="#b9c2c4"><circle cx="28" cy="35" r="4"/><circle cx="93" cy="35" r="4"/></g>
+    </symbol>
+
+    <symbol id="lorry" viewBox="0 0 200 66">
+      <path d="M2 4h142v46H2z" fill="#f4f6f4"/>
+      <path d="M38 4v46M74 4v46M110 4v46" stroke="#cfd6d3" stroke-width="2"/>
+      <path d="M149 14h22c6 0 9 3 12 10l5 11c5 2 7 5 7 9v9h-46z" fill="currentColor"/>
+      <path d="M163 19h8c4 0 6 4 9 12h-17z" fill="#24343a"/>
+      <path d="M2 50h192v6H2z" fill="#3a4448"/>
+      <path d="M190 43h5v5h-5z" fill="#fff3b0"/>
+      <g fill="#1b2022"><circle cx="24" cy="56" r="9"/><circle cx="46" cy="56" r="9"/><circle cx="124" cy="56" r="9"/><circle cx="173" cy="56" r="9"/></g>
+      <g fill="#b9c2c4"><circle cx="24" cy="56" r="4"/><circle cx="46" cy="56" r="4"/><circle cx="124" cy="56" r="4"/><circle cx="173" cy="56" r="4"/></g>
+    </symbol>
+
+    <symbol id="bus" viewBox="0 0 180 60">
+      <path d="M8 4h160c6 0 8 4 9 12l2 22c0 8-2 12-7 12H8c-4 0-6-2-6-6V10c0-4 2-6 6-6z" fill="currentColor"/>
+      <path d="M8 11h136v16H8zM150 11h18l4 18h-22z" fill="#24343a"/>
+      <path d="M32 11v16M60 11v16M88 11v16M116 11v16" stroke="currentColor" stroke-width="4"/>
+      <path d="M2 34h177v4H2z" fill="#fff" opacity=".8"/>
+      <g fill="#1b2022"><circle cx="38" cy="50" r="9"/><circle cx="142" cy="50" r="9"/></g>
+      <g fill="#b9c2c4"><circle cx="38" cy="50" r="4"/><circle cx="142" cy="50" r="4"/></g>
+    </symbol>
+
+    <symbol id="tree" viewBox="0 0 60 90">
+      <path d="M27 50h6l2 40H25z" fill="#6f7f74"/>
+      <path d="M30 4c9 0 14 6 14 13 8 2 12 9 10 17-1 8-7 13-14 13-6 6-14 6-20 0-8 0-14-6-14-14 0-7 4-13 10-15C16 10 21 4 30 4z" fill="#7fa88b"/>
+    </symbol>
+
+    <!-- The blades are a separate drawing, because only the blades turn. -->
+    <symbol id="blades" viewBox="-50 -50 100 100">
+      <path id="blade" d="M-2 0C-5-12-3-32 1-48 4-32 4-12 2 0z" fill="#8fa9b3"/>
+      <use href="#blade" transform="rotate(120)"/><use href="#blade" transform="rotate(240)"/>
+      <circle r="4" fill="#78949f"/>
+    </symbol>
+
+    <symbol id="smoke" viewBox="0 -14 124 80">
+      <path d="M28 62a22 22 0 0 1-4-43 26 26 0 0 1 48-8 20 20 0 0 1 30 12 20 20 0 0 1-4 39z" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <header>
+    <div class="sign">
+      <h1>Eco-Tech – Code for a Greener Future</h1>
+      <p>Cars and transport. Pair 4: Mendim and Leart</p>
+    </div>
+    <nav>
+      <a class="sign" href="#problem">The problem <svg><use href="#arrow"/></svg></a>
+      <a class="sign" href="#future">The world in 2050 <svg><use href="#arrow"/></svg></a>
+      <a class="sign" href="#tool">Our tool <svg><use href="#arrow"/></svg></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="problem">
+      <h2>The problem</h2>
+      <p>You ask for a lift to a place you could easily walk to. Later, you feel a little bad about it. That feeling is called eco-guilt, and when it comes to transport, there is a good reason for it.</p>
+      <p>In 2024, transport produced about 32% of all greenhouse gas emissions in the European Union. Almost three quarters of that came from road vehicles. Transport emissions were also 28% higher than in 1990. <a href="#source-1">[1]</a></p>
+      <p>In Kosovo, the age of our cars makes things worse. A World Bank study found that there were around 340,000 registered vehicles in 2018, and that the average car was 19 years old. Old diesel cars do not only produce CO2. They also pollute the air that we breathe in our streets. <a href="#source-2">[2]</a></p>
+      <p>However, feeling guilty does not reduce emissions. Knowing which of your trips matter most is far more useful, and that is why we built a calculator.</p>
+    </section>
+
+    <section id="future">
+      <h2>The world in 2050</h2>
+      <p>In 2050, today's students will be around forty years old. What kind of streets will we be living in?</p>
+      <div class="sign fork">
+        <div>
+          <h3><svg class="left"><use href="#arrow"/></svg> If we change our habits</h3>
+          <p>Cities will have built safe bike lanes and reliable bus lines. Most people will be sharing cars instead of owning two or three per family. Children will be walking to school and breathing cleaner air.</p>
+        </div>
+        <div>
+          <h3><svg class="right"><use href="#arrow"/></svg> If we do nothing</h3>
+          <p>We will be spending even more time in traffic jams. The number of cars will have grown, and summers will have become hotter. We will be paying for problems that we could have prevented.</p>
+        </div>
+      </div>
+      <p>The first future is possible. If European countries do everything they have planned, transport emissions in the EU will have fallen by about 71% between 2024 and 2050. <a href="#source-1">[1]</a> Technology alone will not be enough, though. An electric car is only as clean as its electricity, and most of Kosovo's electricity still comes from coal. <a href="#source-5">[5]</a> The trips we choose today matter too.</p>
+    </section>
+
+    <section id="tool">
+      <h2>Our tool</h2>
+      <p>How much CO2 does your travel produce? Think of a normal week and fill in the form. You can leave a field empty if you do not use that kind of transport.</p>
+
+      <div class="columns">
+        <!-- "novalidate" turns off the browser's own error messages, because calculator.js checks the numbers. -->
+        <form id="calculator" class="sign" novalidate>
+          <fieldset>
+            <legend>By car</legend>
+            <label>Distance per week <input type="number" id="carKm" step="any" placeholder="0"> <span>km</span></label>
+            <label>People in the car <input type="number" id="people" value="1"> <span>people</span></label>
+            <label>Type of car
+              <select id="fuel">
+                <option value="petrolCar">Petrol</option>
+                <option value="dieselCar">Diesel</option>
+                <option value="electricCar">Electric</option>
+              </select>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Other travel per week</legend>
+            <label>City bus <input type="number" id="busKm" step="any" placeholder="0"> <span>km</span></label>
+            <label>Intercity bus or train <input type="number" id="intercityKm" step="any" placeholder="0"> <span>km</span></label>
+            <label>Walking or cycling <input type="number" id="walkKm" step="any" placeholder="0"> <span>km</span></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Short flights per year</legend>
+            <label>A return trip is 2 flights <input type="number" id="flights" placeholder="0"> <span>flights</span></label>
+          </fieldset>
+
+          <button type="submit">Calculate my CO2</button>
+        </form>
+
+        <!-- role="status" makes screen readers read new messages aloud. -->
+        <div id="output" role="status">
+          <p id="hint">Your result will appear here. Enter at least one number above 0, then press the button.</p>
+          <p id="warning" hidden>One or more fields had a negative number or no real number. We counted them as 0 (or as 1 person in the car).</p>
+
+          <div id="result" hidden>
+            <!-- calculator.js adds "low", "medium" or "high" to this sign, and style.css gives it a colour. -->
+            <div id="resultSign" class="sign">
+              <h3>Your level: <span id="level"></span></h3>
+              <p class="big"><strong id="yearly"></strong> kg of CO2 per year</p>
+              <p><strong id="weekly"></strong> kg of CO2 per week</p>
+              <div class="track"><div id="bar"></div></div>
+              <p class="scale"><span>0</span> <span>EU average</span></p>
+              <p><span id="levelText"></span> <span id="percent"></span></p>
+            </div>
+            <h3>What you can do</h3>
+            <p id="biggest"></p>
+            <ol id="tips"></ol>
+            <p id="walking"></p>
+          </div>
+        </div>
+      </div>
+
+      <p class="note">This is an estimate. The numbers are averages from the UK government <a href="#source-3">[3]</a>, so real trips in Kosovo can be different. The result for electric cars is too low for Kosovo, because it uses UK electricity. The EU average <a href="#source-4">[4]</a> also includes lorries and vans, but not international flights.</p>
+    </section>
+
+    <section id="sources">
+      <h2>Sources</h2>
+      <ol>
+        <li id="source-1"><a href="https://www.eea.europa.eu/en/analysis/publications/sustainability-of-europes-mobility-systems-2026/climate">European Environment Agency: Sustainability of Europe's mobility systems 2026, Climate</a></li>
+        <li id="source-2"><a href="https://documents1.worldbank.org/curated/en/272811563348191164/pdf/Kosovo-A-Future-of-Green-Transport-and-Clean-Air.pdf">World Bank: Kosovo, A Future of Green Transport and Clean Air</a></li>
+        <li id="source-3"><a href="https://www.gov.uk/government/publications/greenhouse-gas-reporting-conversion-factors-2026">UK government (DESNZ): Greenhouse gas reporting, conversion factors 2026</a></li>
+        <li id="source-4"><a href="https://ourworldindata.org/grapher/per-capita-co2-transport">Our World in Data: Per capita CO2 emissions from transport</a></li>
+        <li id="source-5"><a href="https://www.intellinews.com/europe-s-most-coal-dependent-country-kosovo-turns-to-renewables-308274/">bne IntelliNews: Europe's most coal-dependent country Kosovo turns to renewables</a></li>
+      </ol>
+    </section>
+  </main>
+
+  <!-- One landscape behind the whole page. It is only decoration, so screen readers skip it (aria-hidden).
+       class="extra" disappears when the result is low. class="heavy" appears when the result is high. -->
+  <label class="pause"><input type="checkbox" id="pause"> Pause</label>
+
+  <div class="scene landscape" aria-hidden="true">
+    <svg class="sky" style="top: 7%; width: 11rem; --time: 110s; --start: -20s" viewBox="0 0 124 80"><use href="#smoke"/></svg>
+    <svg class="sky" style="top: 24%; width: 7rem; --time: 150s; --start: -95s" viewBox="0 0 124 80"><use href="#smoke"/></svg>
+    <svg class="sky" style="top: 40%; width: 9rem; --time: 130s; --start: -70s" viewBox="0 0 124 80"><use href="#smoke"/></svg>
+
+    <svg class="hills far" viewBox="0 0 1600 300" preserveAspectRatio="none"><path d="M0 140C200 40 330 60 520 120S860 30 1060 90s340-70 540 10v200H0z"/></svg>
+    <svg class="hills middle" viewBox="0 0 1600 300" preserveAspectRatio="none"><path d="M0 120c220-70 400-30 620 0s380-70 620-20 260-20 360-40v240H0z"/></svg>
+
+    <!-- Left: the clean future, with wind turbines and trees. -->
+    <div class="side clean">
+      <div class="turbine" style="left: 26%; height: 88%"><svg style="--time: 9s"><use href="#blades"/></svg></div>
+      <div class="turbine" style="left: 58%; height: 64%"><svg style="--time: 7s"><use href="#blades"/></svg></div>
+      <div class="turbine" style="left: 84%; height: 76%"><svg style="--time: 11s"><use href="#blades"/></svg></div>
+      <svg class="tree" style="left: 4%; height: 30%"><use href="#tree"/></svg>
+      <svg class="tree" style="left: 38%; height: 24%"><use href="#tree"/></svg>
+      <svg class="tree" style="left: 66%; height: 32%"><use href="#tree"/></svg>
+    </div>
+
+    <!-- Right: the coal power station. The white cloud over the wide tower is only water vapour. -->
+    <div class="side coal">
+      <svg class="cloud steam" style="--start: -2s; --drift: 1rem" viewBox="0 0 124 80"><use href="#smoke"/></svg>
+      <svg class="cloud steam" style="--start: -9s; --drift: 2rem" viewBox="0 0 124 80"><use href="#smoke"/></svg>
+      <div>
+        <svg class="cloud" viewBox="0 -14 124 80" style="--start: -1s; --drift: 0rem"><use href="#smoke" width="124" height="80" y="-14"/><text x="62" y="44">CO<tspan dy="6" font-size="17">2</tspan></text></svg>
+        <svg class="cloud" viewBox="0 -14 124 80" style="--start: -8s; --drift: 1rem"><use href="#smoke" width="124" height="80" y="-14"/><text x="62" y="44">CO<tspan dy="6" font-size="17">2</tspan></text></svg>
+      </div>
+      <div class="extra">
+        <svg class="cloud" viewBox="0 -14 124 80" style="--start: -4.5s; --drift: -1rem"><use href="#smoke" width="124" height="80" y="-14"/><text x="62" y="44">CO<tspan dy="6" font-size="17">2</tspan></text></svg>
+        <svg class="cloud" viewBox="0 -14 124 80" style="--start: -11.5s; --drift: 0.5rem"><use href="#smoke" width="124" height="80" y="-14"/><text x="62" y="44">CO<tspan dy="6" font-size="17">2</tspan></text></svg>
+      </div>
+      <div class="heavy">
+        <svg class="cloud" viewBox="0 -14 124 80" style="--start: -2.8s; --drift: 1.5rem"><use href="#smoke" width="124" height="80" y="-14"/><text x="62" y="44">CO<tspan dy="6" font-size="17">2</tspan></text></svg>
+        <svg class="cloud" viewBox="0 -14 124 80" style="--start: -6.3s; --drift: -1rem"><use href="#smoke" width="124" height="80" y="-14"/><text x="62" y="44">CO<tspan dy="6" font-size="17">2</tspan></text></svg>
+        <svg class="cloud" viewBox="0 -14 124 80" style="--start: -9.8s; --drift: 0.5rem"><use href="#smoke" width="124" height="80" y="-14"/><text x="62" y="44">CO<tspan dy="6" font-size="17">2</tspan></text></svg>
+        <svg class="cloud" viewBox="0 -14 124 80" style="--start: -13.2s; --drift: -0.5rem"><use href="#smoke" width="124" height="80" y="-14"/><text x="62" y="44">CO<tspan dy="6" font-size="17">2</tspan></text></svg>
+      </div>
+      <svg class="plant" viewBox="0 0 300 300">
+        <!-- cooling tower -->
+        <path d="M2 300c18-56 22-96 16-148h64c-6 52-2 92 16 148z" fill="#cfdadd"/>
+        <path d="M58 152h24c-6 52-2 92 16 148H68c-8-56-12-94-10-148z" fill="#b6c5ca"/>
+        <ellipse cx="50" cy="152" rx="32" ry="5" fill="#93a6ad"/>
+        <!-- boiler house -->
+        <path d="M178 300V150h14v-14h34v14h14v150z" fill="#8497a0"/>
+        <path d="M214 300V136h12v14h14v150z" fill="#71858f"/>
+        <path d="M186 164h20M186 180h20M186 196h20" stroke="#ffe08a" stroke-width="5" stroke-dasharray="5 3"/>
+        <!-- coal conveyor -->
+        <path d="M240 160l60 110v13l-60-109z" fill="#93a6ad"/>
+        <path d="M262 212v88M284 252v48" stroke="#8497a0" stroke-width="4"/>
+        <!-- tall chimney -->
+        <path d="M144 22h12l7 278h-26z" fill="#eef2f3"/>
+        <path d="M144 22h12l.5 22h-13zM143 66h14l.5 22h-15zM142 110h16l.5 22h-17z" fill="#c4463b"/>
+        <path d="M151 22h5l7 278h-9z" fill="#24343a" opacity=".14"/>
+        <!-- turbine hall -->
+        <path d="M104 300v-70l14-8v8l14-8v8l14-8v8l14-8v8l14-8v78z" fill="#9fb0b7"/>
+        <path d="M110 246h58" stroke="#e4ecef" stroke-width="8" stroke-dasharray="9 4"/>
+      </svg>
+    </div>
+
+    <svg class="hills near" viewBox="0 0 1600 100" preserveAspectRatio="none"><path d="M0 40C260 0 480 60 760 50S1240 0 1600 40v60H0z"/></svg>
+  </div>
+
+  <!-- The road is in front of the page. The yellow car shows how far the reader has scrolled. -->
+  <div class="scene road" aria-hidden="true">
+    <div class="lane back" style="--time: 19s">
+      <div class="car" style="--start: -1s; color: #9fb0b5"><svg viewBox="0 0 120 44"><use href="#car"/></svg><svg class="puff" viewBox="0 0 124 80"><use href="#smoke"/></svg></div>
+      <div class="car lorry" style="--start: -5.5s; color: #3f7fa6"><svg viewBox="0 0 200 66"><use href="#lorry"/></svg><svg class="puff" viewBox="0 0 124 80"><use href="#smoke"/></svg></div>
+      <div class="car extra" style="--start: -10.2s; color: #f7f8f7"><svg viewBox="0 0 120 44"><use href="#car"/></svg><svg class="puff" viewBox="0 0 124 80"><use href="#smoke"/></svg></div>
+      <div class="car heavy" style="--start: -14.8s; color: #c8321f"><svg viewBox="0 0 120 44"><use href="#car"/></svg><svg class="puff" viewBox="0 0 124 80"><use href="#smoke"/></svg></div>
+    </div>
+    <div class="lane" style="--time: 13s">
+      <div class="car extra" style="--start: -1s; color: #c8321f"><svg viewBox="0 0 120 44"><use href="#car"/></svg><svg class="puff" viewBox="0 0 124 80"><use href="#smoke"/></svg></div>
+      <div class="car bus" style="--start: -4s; color: #00643a"><svg viewBox="0 0 180 60"><use href="#bus"/></svg><svg class="puff" viewBox="0 0 124 80"><use href="#smoke"/></svg></div>
+      <div class="car heavy" style="--start: -7.4s; color: #3f7fa6"><svg viewBox="0 0 120 44"><use href="#car"/></svg><svg class="puff" viewBox="0 0 124 80"><use href="#smoke"/></svg></div>
+      <div class="car" style="--start: -10.4s; color: #f7f8f7"><svg viewBox="0 0 120 44"><use href="#car"/></svg><svg class="puff" viewBox="0 0 124 80"><use href="#smoke"/></svg></div>
+    </div>
+    <div class="lane">
+      <svg class="yours" viewBox="0 0 120 44"><use href="#car"/></svg>
+    </div>
+  </div>
+
+  <!-- content.js comes first, because calculator.js uses the texts from it. -->
+  <script src="content.js"></script>
+  <script src="calculator.js"></script>
+</body>
+</html>
